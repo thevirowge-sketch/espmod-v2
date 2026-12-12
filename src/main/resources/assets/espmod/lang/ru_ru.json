@@ -1,0 +1,10 @@
+{
+ "category.espmod": "ESP Mod",
+ "key.espmod.player_esp": "Игроки ESP",
+ "key.espmod.mob_esp": "Мобы ESP",
+ "key.espmod.item_esp": "Предметы ESP",
+ "key.espmod.fullbright": "Яркость",
+ "key.espmod.sprint": "Авто-спринт",
+ "key.espmod.hitboxes": "Хитбоксы",
+ "key.espmod.radar": "Радар игроков"
+}

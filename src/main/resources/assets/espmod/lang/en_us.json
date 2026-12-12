@@ -1,0 +1,10 @@
+{
+ "category.espmod": "ESP Mod",
+ "key.espmod.player_esp": "Player ESP",
+ "key.espmod.mob_esp": "Mob ESP",
+ "key.espmod.item_esp": "Item ESP",
+ "key.espmod.fullbright": "Fullbright",
+ "key.espmod.sprint": "Auto sprint",
+ "key.espmod.hitboxes": "Hitboxes",
+ "key.espmod.radar": "Player radar"
+}
